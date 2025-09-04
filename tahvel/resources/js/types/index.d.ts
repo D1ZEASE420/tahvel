@@ -35,3 +35,32 @@ export interface User {
 }
 
 export type BreadcrumbItemType = BreadcrumbItem;
+
+export interface UserContext {
+    id: number;
+    basic: boolean;
+    secondary: boolean;
+    vocational: boolean;
+    higher: boolean;
+    doctoral: boolean;
+    letterGrades: boolean;
+    withoutEkis: boolean;
+    hasPinalCertificateNr: boolean;
+    hmodules: boolean;
+    ehisSchool: string;
+    timetableType: string;
+    logo: string; // base64 string
+  }
+  
+  interface UserData {
+    name: string;
+    user: number;
+    person: number;
+    student: number;
+    teacher: number | null;
+    teacherUuid: string | null;
+    studentGroupId: number;
+    roleCode: string;
+    school: School;
+  }
+  
